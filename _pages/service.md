@@ -7,6 +7,9 @@ nav: true
 nav_order: 8
 ---
 
+### 2028
+- PC: SIGMOD 2028, VLDB 2028, SPAA 2028, SEA 2028
+
 ### 2027
 - PC: SIGMOD 2027, VLDB 2027, ACDA 2027, SPAA 2027
 
